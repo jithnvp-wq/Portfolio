@@ -1,22 +1,105 @@
 <!DOCTYPE html>
-<html lang="ml">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JITHIN VP - WordPress Developer & Digital Marketer</title>
     <style>
-        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
-        h1 { color: #333; }
-        .project { border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 8px; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: linear-gradient(135deg, #e3f2fd, #ffffff); 
+            margin: 0; 
+            padding: 20px; 
+            color: #333;
+        }
+        .container { max-width: 1100px; margin: auto; }
+        .hero { 
+            text-align: center; 
+            padding: 80px 20px; 
+            background: rgba(255, 255, 255, 0.8); 
+            border-radius: 15px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+        .hero h1 { 
+            font-size: 64px; 
+            font-weight: 800; 
+            color: #0d47a1; 
+            margin-bottom: 10px; 
+        }
+        .hero h2 { 
+            font-size: 24px; 
+            color: #2979ff; 
+            font-weight: 500; 
+            margin-bottom: 20px; 
+        }
+        .hero p { 
+            font-size: 16px; 
+            color: #666; 
+            max-width: 700px; 
+            margin: auto; 
+            line-height: 1.6; 
+        }
+        .section-title { text-align: center; font-size: 36px; color: #333; margin-bottom: 30px; font-weight: 700; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .card { 
+            background: white; 
+            padding: 20px; 
+            border-radius: 15px; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+            transition: 0.3s; 
+        }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .card img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 15px; }
+        .card h3 { color: #0d47a1; font-size: 22px; margin-bottom: 10px; }
+        .card p { font-size: 14px; color: #777; line-height: 1.5; margin-bottom: 15px; }
+        .card a { 
+            display: inline-block; 
+            padding: 12px 25px; 
+            background: #2979ff; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 5px; 
+            font-weight: 600; 
+            transition: 0.2s; 
+        }
+        .card a:hover { background: #0d47a1; }
     </style>
 </head>
 <body>
-    <h1>എന്റെ പോർട്ട്‌ഫോളിയോ</h1>
-    <p>ഹലോ, ഞാൻ ഒരു വെബ് ഡെവലപ്പർ ആണ്.</p>
-    
-    <h2>എന്റെ വർക്കുകൾ</h2>
-    <div class="project">
-        <h3>പ്രോജക്റ്റ് 1</h3>
-        <p>ഇവിടെ നിങ്ങളുടെ വർക്കിനെക്കുറിച്ചുള്ള വിവരങ്ങൾ എഴുതുക.</p>
+
+<div class="container">
+    <div class="hero">
+        <h1>JITHIN VP</h1>
+        <h2>WORDPRESS DEVELOPER / DIGITAL MARKETER</h2>
+        <p>I am a skilled WordPress Developer and Digital Marketer with expertise in SEO, Meta Ads, and comprehensive digital marketing strategies. Successfully developed and launched over 25 websites, including WooCommerce platforms, and managed 100+ Meta ad campaigns delivering measurable results.</p>
     </div>
+
+    <div class="section-title">Featured Projects</div>
+
+    <div class="grid">
+        <div class="card">
+            <img src="placeholder.jpg" alt="Sefid Properties">
+            <h3>Sefid Properties</h3>
+            <p>Real estate platform developed to showcase modern properties and provide a seamless user experience.</p>
+            <a href="https://sefidproperties.com/" target="_blank">View Site</a>
+        </div>
+        
+        <div class="card">
+            <img src="placeholder.jpg" alt="RoomReady">
+            <h3>RoomReady</h3>
+            <p>E-commerce platform for seamless shopping, developed with advanced WooCommerce functionalities.</p>
+            <a href="https://shop.roomready.me/" target="_blank">View Site</a>
+        </div>
+
+        <div class="card">
+            <img src="placeholder.jpg" alt="Galaxy Premium Dates">
+            <h3>Galaxy Premium Dates</h3>
+            <p>An elegant e-commerce website designed to present premium products attractively to customers.</p>
+            <a href="https://shop.galaxypremiumdates.com/" target="_blank">View Site</a>
+        </div>
+    </div>
+</div>
+
 </body>
 </html>
